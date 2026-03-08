@@ -1,0 +1,12 @@
+# Core Frameworks
+streamlit
+transformers
+torch
+sentence-transformers
+
+# Compatibility (Fixes the Keras 3 error)
+tf-keras
+
+# Data Handling
+pandas
+numpy

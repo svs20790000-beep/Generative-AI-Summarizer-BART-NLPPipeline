@@ -1,0 +1,8 @@
+2026-03-08 15:30:37,974 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-08 15:30:41,448 - INFO - Upload a .txt file to generate a concise summary using BART.
+2026-03-08 15:30:41,782 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-08 15:31:32,991 - INFO - Upload a .txt file to generate a concise summary using BART.
+2026-03-08 15:31:35,614 - INFO - Upload a .txt file to generate a concise summary using BART.
+2026-03-08 15:32:28,636 - INFO - Upload a .txt file to generate a concise summary using BART.
